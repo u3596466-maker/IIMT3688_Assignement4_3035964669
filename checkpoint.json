@@ -1,0 +1,4 @@
+{
+  "stage_0": "Cleaned ClimateChange.csv: removed duplicates/empty rows, normalized headers.",
+  "stage_1": "Top temperature trend factors: CO2, CH4, N2O, and CFC concentrations show strongest positive association; aerosols show a cooling influence. Actions: prioritize GHG reduction, monitor aerosol policy impacts, and track ENSO variability for short-term planning."
+}
